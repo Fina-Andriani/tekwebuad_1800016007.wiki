@@ -39,6 +39,8 @@ Processor : Intel(R) Celeron(R) 2957U @ 1.40GHz (2Pus), ~1.4GHz
 Memori : 2048MB RAM
 Page File : 1978MB used, 757MB available
 DirectX Version : DirectX 12
+URL Screenshot :
+![9](https://user-images.githubusercontent.com/62319630/76930009-14f5b500-6918-11ea-985a-e52dc0b327a4.PNG)
 
 3.)
  a. Download Node.JS Installer pada website resminya di https://nodejs.org/download/
@@ -54,8 +56,8 @@ npm -v
 untuk melihat versi npm yang terinstall
 
 4.)
-
-
+URL Screenshot :
+![8](https://user-images.githubusercontent.com/62319630/76930014-18893c00-6918-11ea-85f9-40b683e68fd0.PNG)
 
 
 
