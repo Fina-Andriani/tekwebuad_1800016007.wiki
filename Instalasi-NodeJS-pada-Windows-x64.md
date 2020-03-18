@@ -47,7 +47,16 @@ URL Screenshot :
  b. Jalankan file msi yang sudah didownload.
  c. Ikuti petunjuk dan User Agreement. Dan tunggu sampai installasi selesai
  d. Sekarang kalian restart computer kalian agar node js dapat terinstall dengan sempurna
-  
+  URL Screenshot :
+
+![1](https://user-images.githubusercontent.com/62319630/76930878-145e1e00-691a-11ea-8d26-bb61c4486d8a.PNG)
+![2](https://user-images.githubusercontent.com/62319630/76930883-158f4b00-691a-11ea-804c-aec45d9fd30d.PNG)
+![3](https://user-images.githubusercontent.com/62319630/76930885-1627e180-691a-11ea-8fbd-deef114aadc9.PNG)
+![4](https://user-images.githubusercontent.com/62319630/76930868-0e683d00-691a-11ea-9a30-e45af72009a2.PNG)
+![5](https://user-images.githubusercontent.com/62319630/76930871-10ca9700-691a-11ea-97c0-8360d6486e2c.PNG)
+![6](https://user-images.githubusercontent.com/62319630/76930873-11632d80-691a-11ea-8551-08b9828887ad.PNG)
+![7](https://user-images.githubusercontent.com/62319630/76930877-13c58780-691a-11ea-9e0c-4a249b8bf795.PNG)
+
 Nahh.. Jika sudah mengikuti tahap-tahap diatas, maka sekarang NodeJS sudah terinstall
 Untuk mengetahuinya bisa buka command prompt, dan ketikan kode berikut
 node -v
