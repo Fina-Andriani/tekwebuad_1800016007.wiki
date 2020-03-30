@@ -5,7 +5,7 @@ a.Pertama membuat halam utama dengan script seperti gambar dibawah ini.
 ![1](https://user-images.githubusercontent.com/62319630/77945583-12696700-72eb-11ea-9288-a6d96449c3a9.PNG)
 ![10](https://user-images.githubusercontent.com/62319630/77945982-c3700180-72eb-11ea-9db0-54133e864214.PNG)
 
-b.
+b. Mengetikan script pada file app.componet.html seperti gambar dibawah ini
 ![2](https://user-images.githubusercontent.com/62319630/77945588-1301fd80-72eb-11ea-8569-6b19792b9bdb.PNG)
 c.
 ![3](https://user-images.githubusercontent.com/62319630/77945593-14cbc100-72eb-11ea-836c-1838776d8087.PNG)
