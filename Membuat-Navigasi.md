@@ -25,3 +25,6 @@ import { TeacherComponent } from './pages/teacher/teacher.component';
 ![8](https://user-images.githubusercontent.com/62319630/77945577-109fa380-72eb-11ea-995b-b0197bfb7e4f.PNG)
 j. maka untuk melihat hasil nya dengan mengecek localhost:4200 pada google seperti gambar dibawah ini
 ![9](https://user-images.githubusercontent.com/62319630/77945580-11383a00-72eb-11ea-93c0-d9af31197905.PNG)
+
+Cara untuk mengupload file project pada github
+![11](https://user-images.githubusercontent.com/62319630/77947567-51e58280-72ee-11ea-9335-f6aff29b2bdd.PNG)
