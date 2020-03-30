@@ -13,7 +13,7 @@ d.Mengatur app.routing.module.ts dengan script seperti dibawah ini
 ![4](https://user-images.githubusercontent.com/62319630/77945598-15fcee00-72eb-11ea-8e67-5fc8cd6237e9.PNG)
 e.Membuat halaman baru pada folder tekweb1800016007 dengan nama home.student dan teacher seperti gambar dibawah ini
 ![5](https://user-images.githubusercontent.com/62319630/77945563-0bdaef80-72eb-11ea-8e41-6515a7bb9622.PNG)
-f.
+f. pada cmd ketikan perintah ng generate componen pages/student dan ng generate component pages/teacher, seperti gambar dibawah ini
 ![5a](https://user-images.githubusercontent.com/62319630/77945569-0da4b300-72eb-11ea-8c83-d06a437586ba.PNG)
 g.
 ![6](https://user-images.githubusercontent.com/62319630/77945571-0ed5e000-72eb-11ea-8ff3-2ad2569d4bab.PNG)
