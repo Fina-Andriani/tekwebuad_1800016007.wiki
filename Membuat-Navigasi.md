@@ -1,7 +1,7 @@
 1.	Buatlah halaman baru pada Angular
 2.	Buat navigasi untuk mengarahkan ke halaman baru tersebut, dan kembali ke halaman semula
 Jawab :
-a.
+a.Pertama membuat halam utama dengan script seperti gambar dibawah ini.
 ![1](https://user-images.githubusercontent.com/62319630/77945583-12696700-72eb-11ea-9288-a6d96449c3a9.PNG)
 b.
 ![2](https://user-images.githubusercontent.com/62319630/77945588-1301fd80-72eb-11ea-8569-6b19792b9bdb.PNG)
