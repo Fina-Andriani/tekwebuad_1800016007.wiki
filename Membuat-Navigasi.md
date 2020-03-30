@@ -9,7 +9,7 @@ b. Mengetikan script pada file app.componet.html seperti gambar dibawah ini
 ![2](https://user-images.githubusercontent.com/62319630/77945588-1301fd80-72eb-11ea-8569-6b19792b9bdb.PNG)
 c.Membuat halaman baru dengan nama home dengan mengetikan ng generate component pages/home
 ![3](https://user-images.githubusercontent.com/62319630/77945593-14cbc100-72eb-11ea-836c-1838776d8087.PNG)
-d.
+d.Mengatur app.routing.module.ts dengan script seperti dibawah ini
 ![4](https://user-images.githubusercontent.com/62319630/77945598-15fcee00-72eb-11ea-8e67-5fc8cd6237e9.PNG)
 e.
 ![5](https://user-images.githubusercontent.com/62319630/77945563-0bdaef80-72eb-11ea-8e41-6515a7bb9622.PNG)
