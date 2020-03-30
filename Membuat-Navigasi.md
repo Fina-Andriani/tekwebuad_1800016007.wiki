@@ -17,7 +17,7 @@ f. pada cmd ketikan perintah ng generate componen pages/student dan ng generate 
 ![5a](https://user-images.githubusercontent.com/62319630/77945569-0da4b300-72eb-11ea-8c83-d06a437586ba.PNG)
 g. dan juga menambahkan pada file app.routing.module.ts dengan perintah seperti gamabr dibawah ini
 ![6](https://user-images.githubusercontent.com/62319630/77945571-0ed5e000-72eb-11ea-8ff3-2ad2569d4bab.PNG)
-h.
+h.Menambahkan juga halaman Student dan teacher pada file app.component.html
 ![7](https://user-images.githubusercontent.com/62319630/77945575-0f6e7680-72eb-11ea-8990-f74c59d382b4.PNG)
 i.
 ![8](https://user-images.githubusercontent.com/62319630/77945577-109fa380-72eb-11ea-995b-b0197bfb7e4f.PNG)
