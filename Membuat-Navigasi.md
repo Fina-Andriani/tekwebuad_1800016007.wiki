@@ -19,7 +19,9 @@ g. dan juga menambahkan pada file app.routing.module.ts dengan perintah seperti 
 ![6](https://user-images.githubusercontent.com/62319630/77945571-0ed5e000-72eb-11ea-8ff3-2ad2569d4bab.PNG)
 h.Menambahkan juga halaman Student dan teacher pada file app.component.html
 ![7](https://user-images.githubusercontent.com/62319630/77945575-0f6e7680-72eb-11ea-8990-f74c59d382b4.PNG)
-i.
+i. dan juga mengimpor halaman pada file app.module.ts dengan mengetikan perintah : import { HomeComponent } from './pages/home/home.component';
+import { StudentComponent } from './pages/student/student.component';
+import { TeacherComponent } from './pages/teacher/teacher.component';
 ![8](https://user-images.githubusercontent.com/62319630/77945577-109fa380-72eb-11ea-995b-b0197bfb7e4f.PNG)
-j.
+j. maka untuk melihat hasil nya dengan mengecek localhost:4200 pada google seperti gambar dibawah ini
 ![9](https://user-images.githubusercontent.com/62319630/77945580-11383a00-72eb-11ea-93c0-d9af31197905.PNG)
