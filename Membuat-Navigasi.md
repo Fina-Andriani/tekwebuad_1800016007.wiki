@@ -2,10 +2,22 @@
 2.	Buat navigasi untuk mengarahkan ke halaman baru tersebut, dan kembali ke halaman semula
 Jawab :
 a.
+![1](https://user-images.githubusercontent.com/62319630/77945583-12696700-72eb-11ea-9288-a6d96449c3a9.PNG)
 b.
+![2](https://user-images.githubusercontent.com/62319630/77945588-1301fd80-72eb-11ea-8569-6b19792b9bdb.PNG)
 c.
+![3](https://user-images.githubusercontent.com/62319630/77945593-14cbc100-72eb-11ea-836c-1838776d8087.PNG)
 d.
+![4](https://user-images.githubusercontent.com/62319630/77945598-15fcee00-72eb-11ea-8e67-5fc8cd6237e9.PNG)
 e.
+![5](https://user-images.githubusercontent.com/62319630/77945563-0bdaef80-72eb-11ea-8e41-6515a7bb9622.PNG)
 f.
+![5a](https://user-images.githubusercontent.com/62319630/77945569-0da4b300-72eb-11ea-8c83-d06a437586ba.PNG)
 g.
+![6](https://user-images.githubusercontent.com/62319630/77945571-0ed5e000-72eb-11ea-8ff3-2ad2569d4bab.PNG)
 h.
+![7](https://user-images.githubusercontent.com/62319630/77945575-0f6e7680-72eb-11ea-8990-f74c59d382b4.PNG)
+i.
+![8](https://user-images.githubusercontent.com/62319630/77945577-109fa380-72eb-11ea-995b-b0197bfb7e4f.PNG)
+j.
+![9](https://user-images.githubusercontent.com/62319630/77945580-11383a00-72eb-11ea-93c0-d9af31197905.PNG)
