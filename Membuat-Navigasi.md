@@ -27,4 +27,7 @@ j. maka untuk melihat hasil nya dengan mengecek localhost:4200 pada google seper
 ![9](https://user-images.githubusercontent.com/62319630/77945580-11383a00-72eb-11ea-93c0-d9af31197905.PNG)
 
 Cara untuk mengupload file project pada github
-![11](https://user-images.githubusercontent.com/62319630/77947567-51e58280-72ee-11ea-9335-f6aff29b2bdd.PNG)
+![12](https://user-images.githubusercontent.com/62319630/77976799-267f8980-7328-11ea-87c0-7ff9c536e7bc.PNG)
+![13](https://user-images.githubusercontent.com/62319630/77976775-18316d80-7328-11ea-9cf9-58edd557d537.PNG)
+![14](https://user-images.githubusercontent.com/62319630/77976789-23849900-7328-11ea-8956-655fda8d82cc.PNG)
+![15](https://user-images.githubusercontent.com/62319630/77976796-25e6f300-7328-11ea-9c0f-44003263846d.PNG)
