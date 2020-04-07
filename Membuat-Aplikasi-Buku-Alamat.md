@@ -49,4 +49,6 @@ Menambahkan kode pada bagian berikut ini:
 Pada app.module.ts 
 ![18](https://user-images.githubusercontent.com/62319630/78647737-30375d00-78e5-11ea-88f9-f5a12e5bbab9.PNG)
 ![19](https://user-images.githubusercontent.com/62319630/78647742-32012080-78e5-11ea-849b-02cf22d948b5.PNG)
+![20](https://user-images.githubusercontent.com/62319630/78647745-33324d80-78e5-11ea-9082-a4082578920e.PNG)
 Selanjutnya Menambahkan kode berikut pada app.component.html
+![21](https://user-images.githubusercontent.com/62319630/78647750-33cae400-78e5-11ea-94e5-42a9aa931546.PNG)
