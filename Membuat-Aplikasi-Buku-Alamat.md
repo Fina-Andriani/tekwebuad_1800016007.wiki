@@ -29,3 +29,4 @@ Selanjutnya menambahkan tombol Buat Alamat yang diletakan pada sisi kanan toolba
 ![9](https://user-images.githubusercontent.com/62319630/78645386-aafe7900-78e1-11ea-8cd7-4ab1b474b7b5.PNG)
 Menambahkan CSS pada file app.component.css dengan kode berikut ini:
 ![10](https://user-images.githubusercontent.com/62319630/78645393-acc83c80-78e1-11ea-9445-aa065bb4420f.PNG)
+Kemudian ,Menambahkan modul komponen Button pada app.module.ts
