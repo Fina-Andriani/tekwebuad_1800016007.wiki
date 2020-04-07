@@ -20,6 +20,7 @@ Kemudian MD akan  memberikan pilihan untuk tema yang akan digunakan. MD memberik
 3. Ketiga, menerapkan template dalam aplikasi, Memasukkan modul komponen Material Desain kedalam modul app.module.ts
 Buka file app.module.ts dan import modul maerial desain seperti pada kode program berikut:
 ![6](https://user-images.githubusercontent.com/62319630/78645109-26abf600-78e1-11ea-811b-df819086c7d5.PNG)
-Selanjutnya adalah memasukkan komponen MD kedalam file app.component.html. Hapus semua yang ada pada file tersebut dan ganti dengan komponen toolbar dibawah ini:
 ![7](https://user-images.githubusercontent.com/62319630/78645370-a3d76b00-78e1-11ea-801b-4da0db130605.PNG)
+Selanjutnya adalah memasukkan komponen MD kedalam file app.component.html. Hapus semua yang ada pada file tersebut dan ganti dengan komponen toolbar dibawah ini:
+
 
