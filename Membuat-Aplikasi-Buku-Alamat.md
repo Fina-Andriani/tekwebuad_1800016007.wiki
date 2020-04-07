@@ -8,3 +8,4 @@ selanjutnya akan muncul pertanyaan Which stylesheet format would you like to use
 ![1a](https://user-images.githubusercontent.com/62319630/78644091-8903f700-78df-11ea-97c0-a9216c9c9ece.PNG)
 Setelah terminal  masuk kedalam folder aplikasi Angular tulislah perintah ng serve seperti pada gambar berikut:
 ![2](https://user-images.githubusercontent.com/62319630/78643479-8523a500-78de-11ea-9ac7-4485d0fabd0b.PNG)
+Tanda proses tersebut berhasil adalah munculnya informasi Compiled successfully. Buka browser dan arahkan ke alamat localhost:4200. Artinya sistem Angular membuat server portable yang dapat diakses pada alamat domain localhost dengan port 4200.
