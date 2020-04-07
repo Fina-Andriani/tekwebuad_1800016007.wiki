@@ -14,3 +14,6 @@ Kemudian akan ada struktur file pada angular, file tersebut berada pada folder a
 ![4](https://user-images.githubusercontent.com/62319630/78644505-2c550c00-78e0-11ea-87c6-02058cd8235b.PNG)
 
 2. Kedua, memasang template dengan menggunakan material desain , yaitu menggunakan perintah ng add @angular/material
+![5](https://user-images.githubusercontent.com/62319630/78645116-29a6e680-78e1-11ea-9428-d1edbb891a00.PNG)
+Kemudian MD akan  memberikan pilihan untuk tema yang akan digunakan. MD memberikan 4 pilihan tema yang dapat kita pilih. Selain pilihan tema, MD juga menyediakan pilihan untuk memasukkan library untuk animasi.
+![6](https://user-images.githubusercontent.com/62319630/78645109-26abf600-78e1-11ea-811b-df819086c7d5.PNG)
