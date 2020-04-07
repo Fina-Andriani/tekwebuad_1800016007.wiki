@@ -79,5 +79,6 @@ Menambahkan trigger pada tombol TAMBAH ALAMAT yang ada pada Toolbar. Tombol ters
 Perintah (click)="tambahAlamat() adalah trigger untuk memanggil fungsi tambahAlamat() pada saat tombol TAMBAH ALAMAT ditekan.
 
 8. Kedelapan, membuat dialog detail alamat, dibawah ini dialog detail alamat yang sudah dibuat
-
+![33](https://user-images.githubusercontent.com/62319630/78648994-00895480-78e7-11ea-84fd-97b523a29c26.PNG)
 untuk membuatnya ikuti langkah berikut :
+Membuat komponen baru dengan menuliskan perintah berikut ini pada terminal.
