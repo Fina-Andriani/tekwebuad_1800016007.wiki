@@ -1,6 +1,8 @@
 Membuat Project Baru Aplikasi Buku Alamat
 Langkah-langkah yang harus dilakukan sebagai berikut :
 1. Pertama membuat project baru dengan nama buku-alamat menggunakan command line(cmd)
+![1](https://user-images.githubusercontent.com/62319630/78643487-89e85900-78de-11ea-8c2b-bde828c75138.PNG)
 
 Kemudian akan menghasilkan output Would you like to add Angular routing?(y/N) lalu ketikan y
 selanjutnya akan muncul pertanyaan Which stylesheet format would you like to use?. Pilih CSS untuk membuat pengaturan style desain menggunakan CSS.
+![2](https://user-images.githubusercontent.com/62319630/78643479-8523a500-78de-11ea-9ac7-4485d0fabd0b.PNG)
