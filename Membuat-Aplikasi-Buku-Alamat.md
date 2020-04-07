@@ -94,9 +94,15 @@ Kemudian panggil fungsi detailAlamat() melalui tombol DETAIL pada list menu.
 ![39](https://user-images.githubusercontent.com/62319630/78651422-8529a200-78ea-11ea-90db-d4cd2dce84b5.PNG)
 9. Kesembilan, membuat dialog konfirmasi Hapus Data, berikut dialog konfirmasi hapus data yang sudah dibuat
 ![40](https://user-images.githubusercontent.com/62319630/78651428-85c23880-78ea-11ea-85cb-6fb66e2e680a.PNG)
+Untuk membuatnya ikuti langkah berikut ini:
+Pertama, membuat komponen dialog-konfirmasi menggunakan perintah berikut ini. Perintah ini adalah shortcut untuk membuat komponen baru pada Angular.
 ![41](https://user-images.githubusercontent.com/62319630/78651431-86f36580-78ea-11ea-9e37-0ae25707e50c.PNG)
+Kedua, Menambahkan DialogKonfirmasiComponent pada atribut entryComponents pada file app.module.ts.Import komponen DialogKonfirmasiComponent pada app.component.ts dan tambahkan fungsi untuk menampilkan dialog.
 ![42](https://user-images.githubusercontent.com/62319630/78651433-88249280-78ea-11ea-903c-d6dc20c065a5.PNG)
 ![43](https://user-images.githubusercontent.com/62319630/78651438-89ee5600-78ea-11ea-90f7-cec1df56f1df.PNG)
+Ketiga, menambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html.
 ![44](https://user-images.githubusercontent.com/62319630/78651441-8b1f8300-78ea-11ea-8b0b-2da2bbfdcbbc.PNG)
+Keempat, menambahkan fungsi konfirmasi() pada dialog-konfirmasi/dialog-konfirmasi.ts untuk memberikan nilai true saat pengguna menekan tombol Ya, Hapus!.
 ![45](https://user-images.githubusercontent.com/62319630/78651446-8bb81980-78ea-11ea-981a-95bebc69d874.PNG)
 ![46](https://user-images.githubusercontent.com/62319630/78651448-8ce94680-78ea-11ea-811d-33089e1aa525.PNG)
+Kondisional if(result == 'true') pada tahap 4 adalah untuk mengeksekusi jika pengguna menyetujui konfirmasi penghapusan. Jika variabel result bernilai true maka hal itu berarti pengguna menyetujui penghapusan data. Buka console (Ctrl+Shift+i) pada browser untuk memastikan bahwa semua berjalan benar. Jika terdapat output Menghapus data saat tombol YA, Hapus! maka semua benar-benar sudah benar.
