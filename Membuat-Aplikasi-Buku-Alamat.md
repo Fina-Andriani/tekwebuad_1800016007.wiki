@@ -17,3 +17,6 @@ Kemudian akan ada struktur file pada angular, file tersebut berada pada folder a
 ![5](https://user-images.githubusercontent.com/62319630/78645116-29a6e680-78e1-11ea-9428-d1edbb891a00.PNG)
 Kemudian MD akan  memberikan pilihan untuk tema yang akan digunakan. MD memberikan 4 pilihan tema yang dapat kita pilih. Selain pilihan tema, MD juga menyediakan pilihan untuk memasukkan library untuk animasi.
 ![6](https://user-images.githubusercontent.com/62319630/78645109-26abf600-78e1-11ea-811b-df819086c7d5.PNG)
+
+3. Ketiga, menerapkan template dalam aplikasi, Memasukkan modul komponen Material Desain kedalam modul app.module.ts
+Buka file app.module.ts dan import modul maerial desain seperti pada kode program berikut:
