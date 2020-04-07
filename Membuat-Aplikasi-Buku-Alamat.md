@@ -83,3 +83,4 @@ Perintah (click)="tambahAlamat() adalah trigger untuk memanggil fungsi tambahAla
 untuk membuatnya ikuti langkah berikut :
 Membuat komponen baru dengan menuliskan perintah berikut ini pada terminal.
 ![34](https://user-images.githubusercontent.com/62319630/78648997-0121eb00-78e7-11ea-9ace-7cf532d6f912.PNG)
+![35](https://user-images.githubusercontent.com/62319630/78649000-01ba8180-78e7-11ea-8b89-aad4bafb1ce0.PNG)
