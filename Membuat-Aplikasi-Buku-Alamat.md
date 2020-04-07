@@ -33,3 +33,4 @@ Kemudian ,Menambahkan modul komponen Button pada app.module.ts
 ![11](https://user-images.githubusercontent.com/62319630/78645397-adf96980-78e1-11ea-805b-4769612bb379.PNG)
 ![12](https://user-images.githubusercontent.com/62319630/78645405-af2a9680-78e1-11ea-8f5c-e78ce4d001e0.PNG)
 Lalu, Menambahkan button pada app.component.html didalam Toolbar
+![13](https://user-images.githubusercontent.com/62319630/78645411-afc32d00-78e1-11ea-91e7-19da21207b78.PNG)
