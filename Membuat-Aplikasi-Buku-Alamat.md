@@ -24,7 +24,7 @@ Buka file app.module.ts dan import modul maerial desain seperti pada kode progra
 Selanjutnya adalah memasukkan komponen MD kedalam file app.component.html. Hapus semua yang ada pada file tersebut dan ganti dengan komponen toolbar dibawah ini:
 ![8](https://user-images.githubusercontent.com/62319630/78645383-a9cd4c00-78e1-11ea-867f-008599fa577e.PNG)
 
-4. Keempat, membuat Desain UI dan membuat Toolbar, setiap daftar alaman berisi 3 menu yaitu Detail, Edit, Delete
+4. Keempat, membuat Desain UI dan membuat Toolbar,
 Selanjutnya menambahkan tombol Buat Alamat yang diletakan pada sisi kanan toolbar
 ![9](https://user-images.githubusercontent.com/62319630/78645386-aafe7900-78e1-11ea-8cd7-4ab1b474b7b5.PNG)
 Menambahkan CSS pada file app.component.css dengan kode berikut ini:
@@ -43,3 +43,7 @@ Selanjutnya, Membuat desain card pada app.component.html. Gambar pada matListAva
 ![16](https://user-images.githubusercontent.com/62319630/78647799-42190000-78e5-11ea-9ef1-231bb259e73c.PNG)
 Menambahkan CSS pada app.component.css. CSS .container akan membuat tampilan card memiliki batas 100px di kanan dan kiri serta batas 50px di atas dan bawah.
 ![17](https://user-images.githubusercontent.com/62319630/78647726-2ca3d600-78e5-11ea-8ac4-46fc1d82e0c7.PNG)
+
+6. Keenam, membuat list menu dengan daftar menu yang berisi Detail, Edit dan Delete
+Menambahkan kode pada bagian berikut ini:
+Pada app.module.ts 
