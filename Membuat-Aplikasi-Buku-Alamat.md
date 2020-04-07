@@ -85,3 +85,18 @@ Membuat komponen baru dengan menuliskan perintah berikut ini pada terminal.
 ![34](https://user-images.githubusercontent.com/62319630/78648997-0121eb00-78e7-11ea-9ace-7cf532d6f912.PNG)
 Kemudian file detail alamat secara otomatis akan muncul seperti dibawah ini
 ![35](https://user-images.githubusercontent.com/62319630/78649000-01ba8180-78e7-11ea-8b89-aad4bafb1ce0.PNG)
+Menambahkan kode HTML berikut ini pada detail-alamat.component.html:
+![36](https://user-images.githubusercontent.com/62319630/78651406-80fd8480-78ea-11ea-87ad-e4f216ae7d44.PNG)
+Menambahkan komponen DetailAlamatComponent pada EntryComponents dalam file app.module.ts. (Lihat langkah serupa pada bagian sebelum ini). Tambahkan juga komponen DetailAlamatComponent pada app.component.ts dan buat juga fungsi untuk membuka dialog.
+![37](https://user-images.githubusercontent.com/62319630/78651414-835fde80-78ea-11ea-96bf-d8b8efe60ac0.PNG)
+![38](https://user-images.githubusercontent.com/62319630/78651420-84910b80-78ea-11ea-8926-3cd4202d014e.PNG)
+Kemudian panggil fungsi detailAlamat() melalui tombol DETAIL pada list menu.
+![39](https://user-images.githubusercontent.com/62319630/78651422-8529a200-78ea-11ea-90db-d4cd2dce84b5.PNG)
+9. Kesembilan, membuat dialog konfirmasi Hapus Data, berikut dialog konfirmasi hapus data yang sudah dibuat
+![40](https://user-images.githubusercontent.com/62319630/78651428-85c23880-78ea-11ea-85cb-6fb66e2e680a.PNG)
+![41](https://user-images.githubusercontent.com/62319630/78651431-86f36580-78ea-11ea-9e37-0ae25707e50c.PNG)
+![42](https://user-images.githubusercontent.com/62319630/78651433-88249280-78ea-11ea-903c-d6dc20c065a5.PNG)
+![43](https://user-images.githubusercontent.com/62319630/78651438-89ee5600-78ea-11ea-90f7-cec1df56f1df.PNG)
+![44](https://user-images.githubusercontent.com/62319630/78651441-8b1f8300-78ea-11ea-8b0b-2da2bbfdcbbc.PNG)
+![45](https://user-images.githubusercontent.com/62319630/78651446-8bb81980-78ea-11ea-981a-95bebc69d874.PNG)
+![46](https://user-images.githubusercontent.com/62319630/78651448-8ce94680-78ea-11ea-811d-33089e1aa525.PNG)
