@@ -67,3 +67,4 @@ Pada saat komponen baru dibuat, secara otomatis sistem Angular juga menambahkan 
 ![27](https://user-images.githubusercontent.com/62319630/78648973-fb2c0a00-78e6-11ea-92a4-7044437df365.PNG)
 ![28](https://user-images.githubusercontent.com/62319630/78648978-fbc4a080-78e6-11ea-8ae3-9e5494d12dfe.PNG)
 Karena komponen baru tersebut akan ditampilkan sebagai Dialog maka kita perlu menambahkan komponen tersebut pada atribut EntryComponents yang ada pada app.module.ts.
+![29](https://user-images.githubusercontent.com/62319630/78648983-fcf5cd80-78e6-11ea-9350-026197c7a205.PNG)
