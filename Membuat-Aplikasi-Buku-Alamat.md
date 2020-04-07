@@ -59,3 +59,4 @@ Untuk menambahkan dialog ikuti langkah berikut:
 Menambahkan modul MatDialog, MatFormField, dan MatInput pada app.module.ts
 ![23](https://user-images.githubusercontent.com/62319630/78649003-03844500-78e7-11ea-9809-176d9b6b6f79.PNG)
 ![24](https://user-images.githubusercontent.com/62319630/78649005-041cdb80-78e7-11ea-9dd3-f0a7e84a1f01.PNG)
+Kemudian, Membuat Component baru untuk membuat desain dialog. Melalui terminal,tuliskan perintah berikut.
