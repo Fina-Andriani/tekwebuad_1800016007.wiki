@@ -13,3 +13,4 @@ Tanda proses tersebut berhasil adalah munculnya informasi Compiled successfully.
 Kemudian akan ada struktur file pada angular, file tersebut berada pada folder app, dan berisi beberapa file sebagai berikut
 ![4](https://user-images.githubusercontent.com/62319630/78644505-2c550c00-78e0-11ea-87c6-02058cd8235b.PNG)
 
+2. Kedua, memasang template dengan menggunakan material desain , yaitu menggunakan perintah ng add @angular/material
