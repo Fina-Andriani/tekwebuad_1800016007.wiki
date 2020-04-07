@@ -47,3 +47,6 @@ Menambahkan CSS pada app.component.css. CSS .container akan membuat tampilan car
 6. Keenam, membuat list menu dengan daftar menu yang berisi Detail, Edit dan Delete
 Menambahkan kode pada bagian berikut ini:
 Pada app.module.ts 
+![18](https://user-images.githubusercontent.com/62319630/78647737-30375d00-78e5-11ea-88f9-f5a12e5bbab9.PNG)
+![19](https://user-images.githubusercontent.com/62319630/78647742-32012080-78e5-11ea-849b-02cf22d948b5.PNG)
+Selanjutnya Menambahkan kode berikut pada app.component.html
