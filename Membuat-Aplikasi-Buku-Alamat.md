@@ -32,3 +32,4 @@ Menambahkan CSS pada file app.component.css dengan kode berikut ini:
 Kemudian ,Menambahkan modul komponen Button pada app.module.ts
 ![11](https://user-images.githubusercontent.com/62319630/78645397-adf96980-78e1-11ea-805b-4769612bb379.PNG)
 ![12](https://user-images.githubusercontent.com/62319630/78645405-af2a9680-78e1-11ea-8f5c-e78ce4d001e0.PNG)
+Lalu, Menambahkan button pada app.component.html didalam Toolbar
