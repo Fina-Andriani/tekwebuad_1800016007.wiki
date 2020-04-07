@@ -20,3 +20,15 @@ Kemudian MD akan  memberikan pilihan untuk tema yang akan digunakan. MD memberik
 
 3. Ketiga, menerapkan template dalam aplikasi, Memasukkan modul komponen Material Desain kedalam modul app.module.ts
 Buka file app.module.ts dan import modul maerial desain seperti pada kode program berikut:
+![7](https://user-images.githubusercontent.com/62319630/78645370-a3d76b00-78e1-11ea-801b-4da0db130605.PNG)
+![8](https://user-images.githubusercontent.com/62319630/78645383-a9cd4c00-78e1-11ea-867f-008599fa577e.PNG)
+Selanjutnya adalah memasukkan komponen MD kedalam file app.component.html. Hapus semua yang ada pada file tersebut dan ganti dengan komponen toolbar dibawah ini:
+![9](https://user-images.githubusercontent.com/62319630/78645386-aafe7900-78e1-11ea-8cd7-4ab1b474b7b5.PNG)
+
+![10](https://user-images.githubusercontent.com/62319630/78645393-acc83c80-78e1-11ea-9445-aa065bb4420f.PNG)
+![11](https://user-images.githubusercontent.com/62319630/78645397-adf96980-78e1-11ea-805b-4769612bb379.PNG)
+![12](https://user-images.githubusercontent.com/62319630/78645405-af2a9680-78e1-11ea-8f5c-e78ce4d001e0.PNG)
+![13](https://user-images.githubusercontent.com/62319630/78645411-afc32d00-78e1-11ea-91e7-19da21207b78.PNG)
+![14](https://user-images.githubusercontent.com/62319630/78645415-b05bc380-78e1-11ea-8ef7-bbb2a413c30a.PNG)
+![15](https://user-images.githubusercontent.com/62319630/78645419-b2258700-78e1-11ea-84dc-130500efe1e2.PNG)
+
