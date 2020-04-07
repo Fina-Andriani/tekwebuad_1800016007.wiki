@@ -40,3 +40,5 @@ Memasukkan komponen Card, List, dan Icon kedalam app.module.ts
 ![14](https://user-images.githubusercontent.com/62319630/78645415-b05bc380-78e1-11ea-8ef7-bbb2a413c30a.PNG)
 ![15](https://user-images.githubusercontent.com/62319630/78645419-b2258700-78e1-11ea-84dc-130500efe1e2.PNG)
 Selanjutnya, Membuat desain card pada app.component.html. Gambar pada matListAvatar mengarah pada folder src/assets. Oleh sebab itu Anda perlu menambahkan gambar dengan nama avatar.png agar gambar tersebut muncul sebagai avatar pada list yang dibuat.
+![16](https://user-images.githubusercontent.com/62319630/78647799-42190000-78e5-11ea-9ef1-231bb259e73c.PNG)
+Menambahkan CSS pada app.component.css. CSS .container akan membuat tampilan card memiliki batas 100px di kanan dan kiri serta batas 50px di atas dan bawah.
