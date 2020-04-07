@@ -24,6 +24,7 @@ Buka file app.module.ts dan import modul maerial desain seperti pada kode progra
 Selanjutnya adalah memasukkan komponen MD kedalam file app.component.html. Hapus semua yang ada pada file tersebut dan ganti dengan komponen toolbar dibawah ini:
 ![8](https://user-images.githubusercontent.com/62319630/78645383-a9cd4c00-78e1-11ea-867f-008599fa577e.PNG)
 
-4. Keempat, membuat Desain UI, setiap daftar alaman berisi 3 menu yaitu Detail, Edit, Delete
-
-
+4. Keempat, membuat Desain UI dan membuat Toolbar, setiap daftar alaman berisi 3 menu yaitu Detail, Edit, Delete
+Selanjutnya menambahkan tombol Buat Alamat yang diletakan pada sisi kanan toolbar
+![9](https://user-images.githubusercontent.com/62319630/78645386-aafe7900-78e1-11ea-8cd7-4ab1b474b7b5.PNG)
+Menambahkan CSS pada file app.component.css dengan kode berikut ini:
