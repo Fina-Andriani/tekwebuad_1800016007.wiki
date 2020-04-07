@@ -64,3 +64,6 @@ Kemudian, Membuat Component baru untuk membuat desain dialog. Melalui terminal,t
 Kemudian file tambah alamat secara otomatis akan muncul seperti dibawah ini
 ![26](https://user-images.githubusercontent.com/62319630/78648965-f8311980-78e6-11ea-870f-490e7710ef2c.PNG)
 Pada saat komponen baru dibuat, secara otomatis sistem Angular juga menambahkan kode baru pada app.module.ts. Kode baru tersebut adalah:
+![27](https://user-images.githubusercontent.com/62319630/78648973-fb2c0a00-78e6-11ea-92a4-7044437df365.PNG)
+Karena komponen baru tersebut akan ditampilkan sebagai Dialog maka kita perlu menambahkan komponen tersebut pada atribut EntryComponents yang ada pada app.module.ts.
+![28](https://user-images.githubusercontent.com/62319630/78648978-fbc4a080-78e6-11ea-8ae3-9e5494d12dfe.PNG)
