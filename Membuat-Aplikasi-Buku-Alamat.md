@@ -73,3 +73,6 @@ Membuat desain HTML untuk menambahkan alamat baru. Pada file tambah-alamat/tamba
 Menambahkan perintah untuk menampilkan dialog dengan cara menambahkan kode pada file app.component.ts.
 ![30](https://user-images.githubusercontent.com/62319630/78648985-fd8e6400-78e6-11ea-950e-f4e66bfb2667.PNG)
 ![31](https://user-images.githubusercontent.com/62319630/78648988-febf9100-78e6-11ea-97e5-78fcdb3ef743.PNG)
+Perintah diatas memanggil halaman TambahAlamatComponent yang ditampilkan dalam dialog.
+
+Menambahkan trigger pada tombol TAMBAH ALAMAT yang ada pada Toolbar. Tombol tersebut digunakan untuk memanggil fungsi buatAlamat() yang sudah dibuat pada proses sebelum ini. Tambahkan perintah (click)="tambahAlamat()" pada file app.component.html.
