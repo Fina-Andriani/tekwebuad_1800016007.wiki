@@ -22,5 +22,8 @@ Buka file app.module.ts dan import modul maerial desain seperti pada kode progra
 ![6](https://user-images.githubusercontent.com/62319630/78645109-26abf600-78e1-11ea-811b-df819086c7d5.PNG)
 ![7](https://user-images.githubusercontent.com/62319630/78645370-a3d76b00-78e1-11ea-801b-4da0db130605.PNG)
 Selanjutnya adalah memasukkan komponen MD kedalam file app.component.html. Hapus semua yang ada pada file tersebut dan ganti dengan komponen toolbar dibawah ini:
+![8](https://user-images.githubusercontent.com/62319630/78645383-a9cd4c00-78e1-11ea-867f-008599fa577e.PNG)
+
+4. Keempat, membuat Desain UI, setiap daftar alaman berisi 3 menu yaitu Detail, Edit, Delete
 
 
