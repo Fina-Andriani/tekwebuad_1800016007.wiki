@@ -54,6 +54,8 @@ Selanjutnya Menambahkan kode berikut pada app.component.html
 ![21](https://user-images.githubusercontent.com/62319630/78647750-33cae400-78e5-11ea-94e5-42a9aa931546.PNG)
 
 7. Ketuju, membuat dialog penambahan alamat, tampilan dialog yang telah dibyat seperti gambar berikut
-
+![22](https://user-images.githubusercontent.com/62319630/78649002-02ebae80-78e7-11ea-8720-5fd91dc3e07f.PNG)
 Untuk menambahkan dialog ikuti langkah berikut:
 Menambahkan modul MatDialog, MatFormField, dan MatInput pada app.module.ts
+![23](https://user-images.githubusercontent.com/62319630/78649003-03844500-78e7-11ea-9809-176d9b6b6f79.PNG)
+![24](https://user-images.githubusercontent.com/62319630/78649005-041cdb80-78e7-11ea-9dd3-f0a7e84a1f01.PNG)
