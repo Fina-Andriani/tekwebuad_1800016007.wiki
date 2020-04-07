@@ -5,6 +5,6 @@ Langkah-langkah yang harus dilakukan sebagai berikut :
 
 Kemudian akan menghasilkan output Would you like to add Angular routing?(y/N) lalu ketikan y
 selanjutnya akan muncul pertanyaan Which stylesheet format would you like to use?. Pilih CSS untuk membuat pengaturan style desain menggunakan CSS.
-
+![1a](https://user-images.githubusercontent.com/62319630/78644091-8903f700-78df-11ea-97c0-a9216c9c9ece.PNG)
 Setelah terminal  masuk kedalam folder aplikasi Angular tulislah perintah ng serve seperti pada gambar berikut:
 ![2](https://user-images.githubusercontent.com/62319630/78643479-8523a500-78de-11ea-9ac7-4485d0fabd0b.PNG)
