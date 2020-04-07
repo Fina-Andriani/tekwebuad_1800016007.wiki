@@ -77,3 +77,4 @@ Perintah diatas memanggil halaman TambahAlamatComponent yang ditampilkan dalam d
 
 Menambahkan trigger pada tombol TAMBAH ALAMAT yang ada pada Toolbar. Tombol tersebut digunakan untuk memanggil fungsi buatAlamat() yang sudah dibuat pada proses sebelum ini. Tambahkan perintah (click)="tambahAlamat()" pada file app.component.html.
 ![32](https://user-images.githubusercontent.com/62319630/78648992-ff582780-78e6-11ea-8a74-b596efb015bf.PNG)
+Perintah (click)="tambahAlamat() adalah trigger untuk memanggil fungsi tambahAlamat() pada saat tombol TAMBAH ALAMAT ditekan.
