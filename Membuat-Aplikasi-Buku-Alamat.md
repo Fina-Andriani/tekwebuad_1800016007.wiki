@@ -70,3 +70,4 @@ Karena komponen baru tersebut akan ditampilkan sebagai Dialog maka kita perlu me
 ![22a](https://user-images.githubusercontent.com/62319630/78650103-a6898e80-78e8-11ea-875a-50ac7a702d19.PNG)
 Membuat desain HTML untuk menambahkan alamat baru. Pada file tambah-alamat/tambah-alamat.component.html buatlah kode HTML berikut:
 ![29](https://user-images.githubusercontent.com/62319630/78648983-fcf5cd80-78e6-11ea-9350-026197c7a205.PNG)
+Menambahkan perintah untuk menampilkan dialog dengan cara menambahkan kode pada file app.component.ts.
