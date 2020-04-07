@@ -16,13 +16,12 @@ Kemudian akan ada struktur file pada angular, file tersebut berada pada folder a
 2. Kedua, memasang template dengan menggunakan material desain , yaitu menggunakan perintah ng add @angular/material
 ![5](https://user-images.githubusercontent.com/62319630/78645116-29a6e680-78e1-11ea-9428-d1edbb891a00.PNG)
 Kemudian MD akan  memberikan pilihan untuk tema yang akan digunakan. MD memberikan 4 pilihan tema yang dapat kita pilih. Selain pilihan tema, MD juga menyediakan pilihan untuk memasukkan library untuk animasi.
-![6](https://user-images.githubusercontent.com/62319630/78645109-26abf600-78e1-11ea-811b-df819086c7d5.PNG)
+
 
 3. Ketiga, menerapkan template dalam aplikasi, Memasukkan modul komponen Material Desain kedalam modul app.module.ts
 Buka file app.module.ts dan import modul maerial desain seperti pada kode program berikut:
-![7](https://user-images.githubusercontent.com/62319630/78645370-a3d76b00-78e1-11ea-801b-4da0db130605.PNG)
-![8](https://user-images.githubusercontent.com/62319630/78645383-a9cd4c00-78e1-11ea-867f-008599fa577e.PNG)
+![6](https://user-images.githubusercontent.com/62319630/78645109-26abf600-78e1-11ea-811b-df819086c7d5.PNG)
+
 Selanjutnya adalah memasukkan komponen MD kedalam file app.component.html. Hapus semua yang ada pada file tersebut dan ganti dengan komponen toolbar dibawah ini:
-![9](https://user-images.githubusercontent.com/62319630/78645386-aafe7900-78e1-11ea-8cd7-4ab1b474b7b5.PNG)
 
 
