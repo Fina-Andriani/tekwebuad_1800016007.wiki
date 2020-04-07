@@ -62,3 +62,4 @@ Menambahkan modul MatDialog, MatFormField, dan MatInput pada app.module.ts
 Kemudian, Membuat Component baru untuk membuat desain dialog. Melalui terminal,tuliskan perintah berikut.
 ![25](https://user-images.githubusercontent.com/62319630/78649007-054e0880-78e7-11ea-8688-4ed750c8befc.PNG)
 Kemudian file tambah alamat secara otomatis akan muncul seperti dibawah ini
+![26](https://user-images.githubusercontent.com/62319630/78648965-f8311980-78e6-11ea-870f-490e7710ef2c.PNG)
