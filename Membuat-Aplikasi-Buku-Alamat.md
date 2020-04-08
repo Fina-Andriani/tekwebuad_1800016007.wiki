@@ -152,4 +152,5 @@ Gambar di bawah adalah respon data yang dihasilkan oleh fungsi getData(). Selanj
 Ketiga, update file app.component.html sehingga seperti pada kode berikut:
 ![18](https://user-images.githubusercontent.com/62319630/78743038-b7d5a800-7987-11ea-92ae-15f60226f28d.PNG)
 Kode *ngFor="let item of dataAlamat" yang ada pada tag list-item akan melakukan perulangan sepanjang data dataAlamat yang merupakan hasil dari pembacaan data pada server. Coba lakukan penambahan data pada server, maka secara otomatis data akan tampil pada list yang sudah dibuat.
+Gambar dibawah merupakan contoh tampilan data yang berhasil diambil dari server.
 ![19](https://user-images.githubusercontent.com/62319630/78743042-ba380200-7987-11ea-878e-17e637f9299a.PNG)
