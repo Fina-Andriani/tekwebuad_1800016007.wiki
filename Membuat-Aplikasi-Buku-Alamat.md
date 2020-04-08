@@ -126,7 +126,7 @@ Setelah itu, memanggil data pada server melalui komponen app.component.ts. Tamba
 ![7](https://user-images.githubusercontent.com/62319630/78743001-a68c9b80-7987-11ea-9727-874224730fbb.PNG)
 Terdapat tiga bagian kode yang harus ditambahkan pada file app.component.ts. Kode this.getData() akan dieksekusi ketika halaman tersebut ditampilkan. Kode this.getData() akan mengeksekusi fungsi getData(). Fungsi tersebut memanggil this.api yang sudah dibuat pada tahap 4. Service yang dipanggil pada fungsi tersebut adalah fungsi status() yang memanggil data dari server http://localhost/rest-api/index.php/api/status.
 
-Selanjutnya, Jalankan aplikasi Angular dan periksa halaman console pada browser. Fokus pada bagian Network dan perhatikan gambar berikut:
+Selanjutnya, menjalankan aplikasi Angular dan periksa halaman console pada browser. Fokus pada bagian Network dan perhatikan gambar berikut:
 Gambar dibawah menunjukkan bahwa permintaan data dari aplikasi Angular sudah berjalan dengan baik dan memperoleh response dari server sesuai dengan yang diharapkan.
 ![8](https://user-images.githubusercontent.com/62319630/78743006-a8565f00-7987-11ea-8c24-a637b2ed858a.PNG)
 ![9](https://user-images.githubusercontent.com/62319630/78743012-aa202280-7987-11ea-9088-b97588f72b07.PNG)
@@ -139,7 +139,7 @@ Membuat data sample dengan mengeksekusi kode sql berikut ini:
 ![12](https://user-images.githubusercontent.com/62319630/78743022-ae4c4000-7987-11ea-9861-5d491df35966.PNG)
 Setelah itu, kita perlu menyediakan Data pada API Codeigniter agar API yang kita buat dapat membaca data yang tersimpan dalam Mysql database maka perlu dilakukan pengaturan koneksi database pada Codeigniter. Buka file pada application/config/database.php dan isikan buku_alamat pada atribut database sesuai dengan nama database yang sudah kita buat pada langkah pertama.
 ![13](https://user-images.githubusercontent.com/62319630/78743025-af7d6d00-7987-11ea-8df3-f665872f0c01.PNG)
-Berikutnya buka file application/controllers/Api.php yang ada pada aplikasi API Codeigniter.
+Berikutnya membuka file application/controllers/Api.php yang ada pada aplikasi API Codeigniter.
 ![14](https://user-images.githubusercontent.com/62319630/78743027-b1dfc700-7987-11ea-9c70-1e5d36601663.PNG)
 Kode diatas merupakan contoh API yang siap kita gunakan. Nama fungsi setelah tanda underscore (_) adalah metode transmisi data via HTTP. Misalnya data_get() maka itu berarti fungsi tersebut dapat diakses melalui url http://localhost/rest-api/index.php/api/data dengan metode GET. Segmen api merupakan nama file pada controller (Api.php) dan segmen data adalah nama fungsi pada class Api. Pola yang sama berlaku untuk metode HTTP POST, PUT, dan DELETE.
 
@@ -158,36 +158,36 @@ Gambar dibawah merupakan contoh tampilan data yang berhasil diambil dari server.
 ![19](https://user-images.githubusercontent.com/62319630/78743042-ba380200-7987-11ea-878e-17e637f9299a.PNG)
 
 12. Menambahkan Data Baru, ikuti langkah berikut.
-Pertama, buka kembali file api.service.ts dan sesuaikan kode sehingga menjadi seperti dibawah ini:
+Pertama, membuka kembali file api.service.ts dan sesuaikan kode sehingga menjadi seperti dibawah ini:
 Fungsi simpan(data) akan mengirimkan data ke server dengan metode POST. Data tersebut akan diterima oleh aplikasi API Codeigniter melalui fungsi data_post() pada Class Api.php.
 ![20](https://user-images.githubusercontent.com/62319630/78748497-61239a80-7996-11ea-9bf9-e6c9db5d1508.PNG)
-Kedua, buka file tambah-alamat.component.ts. Sesuaikan kode terhadap penambahan kode berikut:
+Kedua, membuka file tambah-alamat.component.ts. Sesuaikan kode terhadap penambahan kode berikut:
 ApiService digunakan untuk mengakses service yang menghubungkan aplikasi Angular dengan API Codeigniter yang terapat pada server. MatDialogRef digunakan untuk menutup dialog setelah data berhasil disimpan oleh fungsi simpan(data).
 Parameter data pada fungsi simpan() diperoleh dari trigger tombol yang terdapat pada tambah-alamat.component.html. Parameter data tersebut merupakan objek yang berisi data-data formulir yang diisi oleh pengguna.
 ![21](https://user-images.githubusercontent.com/62319630/78748502-6385f480-7996-11ea-98b5-18a3199f17a7.PNG)
-Ketiga, buka file tambah-alamat.component.html dan sesuaikan sehigga kode menjadi seperti berikut ini:
+Ketiga, membuka file tambah-alamat.component.html dan sesuaikan sehigga kode menjadi seperti berikut ini:
  menggunakan [(ngModel)] untuk mengambil data input. 
 Trigger penyimpanan diletakkan pada tombol pada saat di klik yakni dengan menjalankan fungsi simpan(data).
 ![22](https://user-images.githubusercontent.com/62319630/78748506-64b72180-7996-11ea-8c63-3782ba148316.PNG)
-Keempat, tambahkan modul Form pada app.module.ts. Buka file tersebut dan sesuaikan kode dengan tambahan berikut:
+Keempat, menambahkan modul Form pada app.module.ts. Buka file tersebut dan sesuaikan kode dengan tambahan berikut:
 ![23](https://user-images.githubusercontent.com/62319630/78748507-654fb800-7996-11ea-8d55-69417cf35d5c.PNG)
 
-13. Membuat List Daftar Alamat Otomatis Diperbarui,  Untuk membuat data secara otomatis diperbarui ketika terdapat pembaruan data, buka file app.component.ts dan sesuaikan kode menjadi seperti dibawah ini:
+13. Membuat List Daftar Alamat Otomatis Diperbarui,  Untuk membuat data secara otomatis diperbarui ketika terdapat pembaruan data, membuka file app.component.ts dan sesuaikan kode menjadi seperti dibawah ini:
 ![24](https://user-images.githubusercontent.com/62319630/78748509-6680e500-7996-11ea-90e8-216941293e20.PNG)
 Selanjutnya, Menampilkan Data yang terseimpan ikuti langkah berikut.
-Pertama, sesuaiakan trigger pada tombol yang membuka dialog detail data pada file app.component.html.
+Pertama, menyesuaiakan trigger pada tombol yang membuka dialog detail data pada file app.component.html.
 Dimana detail alamat dieksekusi oleh perintah (click)="detailAlamat(item)". Parameter item merupakan object yang didalamnya terdapat data-data alamat (nama, email, hp, dll).
 ![25](https://user-images.githubusercontent.com/62319630/78748511-67197b80-7996-11ea-9a19-60821ea8350c.PNG)
-Kedua, buka file app.component.ts dan sesuaikan kode dengan kode berikut:
+Kedua, membuka file app.component.ts dan sesuaikan kode dengan kode berikut:
 Atribut data:item pada object dialogRef akan mengirimkan data item ke komponen dialog detail data.
 ![26](https://user-images.githubusercontent.com/62319630/78748516-68e33f00-7996-11ea-873d-c56ab158ac2f.PNG)
-Ketiga, buka file detail-alamat.component.ts dan sesuaikan kode menjadi seperti berikut:
+Ketiga, membuka file detail-alamat.component.ts dan sesuaikan kode menjadi seperti berikut:
 ![27](https://user-images.githubusercontent.com/62319630/78748518-6a146c00-7996-11ea-8711-2e13b94f9d92.PNG)
 Keempat, membuka file detail-alamat.component.html dan sesuaikan kode menjadi seperti berikut ini:
 {{data.nama}} akan menampilkan variabel nama yang diperoleh dari list data. Nama atribut pada objek data merupakan nama atribut yang ada pada database.
 ![28](https://user-images.githubusercontent.com/62319630/78748524-6aad0280-7996-11ea-8164-c64fa4359b61.PNG)
 
-14. Memperbarui Data, dengan langkag-langkat berikut ini
+14. Memperbarui Data, dengan langkah-langkah berikut ini
 Pertama, membuka file app.component.html dan pastikan tombol Edit Data sudah memuat perintah untuk membuka dialog, dilengkapi dengan parameter item (editAlamat(item)).
 ![29](https://user-images.githubusercontent.com/62319630/78748527-6b459900-7996-11ea-9fe9-f406709a96b1.PNG)
 Kedua, menyesuaikan kode pada app.component.ts sehingga fungsi untuk menampilkan dialog formulir menjadi seperti berikut:
