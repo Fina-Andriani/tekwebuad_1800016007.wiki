@@ -192,3 +192,21 @@ Pertama, membuka file app.component.html dan pastikan tombol Edit Data sudah mem
 ![29](https://user-images.githubusercontent.com/62319630/78748527-6b459900-7996-11ea-9fe9-f406709a96b1.PNG)
 Kedua, menyesuaikan kode pada app.component.ts sehingga fungsi untuk menampilkan dialog formulir menjadi seperti berikut:
 ![30](https://user-images.githubusercontent.com/62319630/78748529-6c76c600-7996-11ea-9454-7bf9269afd1a.PNG)
+Ketiga, sesuaikan file tambah-alamat.component.ts menjadi seperti di bawah ini:
+![31](https://user-images.githubusercontent.com/62319630/78800266-75db4f00-79e5-11ea-899d-b507fbf1ac20.PNG)
+Kemudian, Variabel data akan diisi oleh data detail alamat jika nilai variabel itemData bernilai null. selanjutnya melakukan modifikasi juga terhadap file app.component.ts untuk fungsi buatAlamat() agar fungsi simpan(data) memiliki dua fungsi yakni menambahkan data baru atau memperbarui data yang sudah ada. Sesuaikan kode pada app.component.ts menjadi seperti berikut ini:
+Kondisional if(data.id == undefined) pada fungsi simpan(data) adalah untuk membedakan fungsu tambah baru atau pembaruan data. Jika variabel data tidak memiliki atribut id maka berarti formulir tersebut adalah formulir baru. Oleh sebab itu perintah yang diberikan adalah perintah penambahan data baru.
+![32](https://user-images.githubusercontent.com/62319630/78800275-77a51280-79e5-11ea-85bd-284bb780ff52.PNG)
+
+15. Menghapus Data, Untuk menambahkan fungsi penghapusan data, kita perlu untuk melakukan modifikasi pada app.component.ts. menyesuaikan kode sehigga menjadi seperti berikut:
+![33](https://user-images.githubusercontent.com/62319630/78800287-7a076c80-79e5-11ea-863d-8c83618f05a4.PNG)
+Selanjutnya, memastikan perintah hapus pada tombol sudah dilengkapi dengan paramter id data.
+![34](https://user-images.githubusercontent.com/62319630/78800290-7aa00300-79e5-11ea-9ad1-6803379bc652.PNG)
+
+![35](https://user-images.githubusercontent.com/62319630/78800296-7bd13000-79e5-11ea-8a8f-75c0d7e091cb.PNG)
+![36](https://user-images.githubusercontent.com/62319630/78800302-7e338a00-79e5-11ea-8cf7-e30d6d98cb30.PNG)
+![37](https://user-images.githubusercontent.com/62319630/78800304-7ecc2080-79e5-11ea-8dfa-f75c94b8c073.PNG)
+![38](https://user-images.githubusercontent.com/62319630/78800312-8095e400-79e5-11ea-947e-39cf4530eb94.PNG)
+![39](https://user-images.githubusercontent.com/62319630/78800315-812e7a80-79e5-11ea-8462-53ff6fdb9610.PNG)
+![40](https://user-images.githubusercontent.com/62319630/78800317-81c71100-79e5-11ea-8903-19fe06ed5b20.PNG)
+![41](https://user-images.githubusercontent.com/62319630/78800324-82f83e00-79e5-11ea-97cd-6bfc93b5a838.PNG)
