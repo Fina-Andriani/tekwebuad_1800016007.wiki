@@ -107,4 +107,5 @@ Keempat, menambahkan fungsi konfirmasi() pada dialog-konfirmasi/dialog-konfirmas
 ![46](https://user-images.githubusercontent.com/62319630/78651448-8ce94680-78ea-11ea-811d-33089e1aa525.PNG)
 Kondisional if(result == 'true') pada tahap 4 adalah untuk mengeksekusi jika pengguna menyetujui konfirmasi penghapusan. Jika variabel result bernilai true maka hal itu berarti pengguna menyetujui penghapusan data. Buka console (Ctrl+Shift+i) pada browser untuk memastikan bahwa semua berjalan benar. Jika terdapat output Menghapus data saat tombol YA, Hapus! maka semua benar-benar sudah benar.
 
-9. Membuat API menggunakan Codeneigniter,
+9. Membuat API menggunakan Codeneigniter, sebelum itu instalisasi Codeneighter terlebih dahulu dengan menggunakan Codeigniter yang sudah dikonfirgurasi agar dapat digunakan untuk keperluan pembuatan API. Unduh file dari repositori github https://github.com/faridsurya/restapi_codeigniter3. Ekstraksi file aplikasi dan pindahkan pada folder htdocs pada XAMPP. Ubah nama folder menjadi rest-api.
+Dan memastikan isi folder rest-api adalah seperti berikut ini:
