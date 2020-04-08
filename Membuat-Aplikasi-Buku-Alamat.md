@@ -174,7 +174,8 @@ Keempat, menambahkan modul Form pada app.module.ts. Buka file tersebut dan sesua
 
 13. Membuat List Daftar Alamat Otomatis Diperbarui,  Untuk membuat data secara otomatis diperbarui ketika terdapat pembaruan data, membuka file app.component.ts dan sesuaikan kode menjadi seperti dibawah ini:
 ![24](https://user-images.githubusercontent.com/62319630/78748509-6680e500-7996-11ea-90e8-216941293e20.PNG)
-Selanjutnya, Menampilkan Data yang terseimpan ikuti langkah berikut.
+
+14.Selanjutnya, Menampilkan Data yang terseimpan ikuti langkah berikut.
 Pertama, menyesuaiakan trigger pada tombol yang membuka dialog detail data pada file app.component.html.
 Dimana detail alamat dieksekusi oleh perintah (click)="detailAlamat(item)". Parameter item merupakan object yang didalamnya terdapat data-data alamat (nama, email, hp, dll).
 ![25](https://user-images.githubusercontent.com/62319630/78748511-67197b80-7996-11ea-9a19-60821ea8350c.PNG)
@@ -187,7 +188,7 @@ Keempat, membuka file detail-alamat.component.html dan sesuaikan kode menjadi se
 {{data.nama}} akan menampilkan variabel nama yang diperoleh dari list data. Nama atribut pada objek data merupakan nama atribut yang ada pada database.
 ![28](https://user-images.githubusercontent.com/62319630/78748524-6aad0280-7996-11ea-8164-c64fa4359b61.PNG)
 
-14. Memperbarui Data, dengan langkah-langkah berikut ini
+15. Memperbarui Data, dengan langkah-langkah berikut ini
 Pertama, membuka file app.component.html dan pastikan tombol Edit Data sudah memuat perintah untuk membuka dialog, dilengkapi dengan parameter item (editAlamat(item)).
 ![29](https://user-images.githubusercontent.com/62319630/78748527-6b459900-7996-11ea-9fe9-f406709a96b1.PNG)
 Kedua, menyesuaikan kode pada app.component.ts sehingga fungsi untuk menampilkan dialog formulir menjadi seperti berikut:
