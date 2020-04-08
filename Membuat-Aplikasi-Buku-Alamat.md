@@ -109,3 +109,7 @@ Kondisional if(result == 'true') pada tahap 4 adalah untuk mengeksekusi jika pen
 
 9. Membuat API menggunakan Codeneigniter, sebelum itu instalisasi Codeneighter terlebih dahulu dengan menggunakan Codeigniter yang sudah dikonfirgurasi agar dapat digunakan untuk keperluan pembuatan API. Unduh file dari repositori github https://github.com/faridsurya/restapi_codeigniter3. Ekstraksi file aplikasi dan pindahkan pada folder htdocs pada XAMPP. Ubah nama folder menjadi rest-api.
 Dan memastikan isi folder rest-api adalah seperti berikut ini:
+![1](https://user-images.githubusercontent.com/62319630/78743045-bad09880-7987-11ea-9652-eda96e00c5ab.PNG)
+![2](https://user-images.githubusercontent.com/62319630/78743049-bc9a5c00-7987-11ea-805c-36cec439131c.PNG)
+![3](https://user-images.githubusercontent.com/62319630/78743050-bdcb8900-7987-11ea-88d9-a6603358c4f3.PNG)
+![4](https://user-images.githubusercontent.com/62319630/78743062-c8861e00-7987-11ea-9ba5-8b264d026bce.PNG)
