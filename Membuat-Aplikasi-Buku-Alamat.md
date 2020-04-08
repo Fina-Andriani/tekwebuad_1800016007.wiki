@@ -203,15 +203,18 @@ Kondisional if(data.id == undefined) pada fungsi simpan(data) adalah untuk membe
 berikut adalah tampilan yang sudah diperbarui
 ![34](https://user-images.githubusercontent.com/62319630/78800290-7aa00300-79e5-11ea-9ad1-6803379bc652.PNG)
 
-15. Menghapus Data, Untuk menambahkan fungsi penghapusan data, kita perlu untuk melakukan modifikasi pada app.component.ts. menyesuaikan kode sehigga menjadi seperti berikut:
-
-Selanjutnya, memastikan perintah hapus pada tombol sudah dilengkapi dengan paramter id data.
-
-
+16. Menghapus Data, Untuk menambahkan fungsi penghapusan data, kita perlu untuk melakukan modifikasi pada app.component.ts. menyesuaikan kode sehigga menjadi seperti berikut:
 ![35](https://user-images.githubusercontent.com/62319630/78800296-7bd13000-79e5-11ea-8a8f-75c0d7e091cb.PNG)
+Terlebih dahulu membuat fungsi hapus(id) pada api.service.ts seperti berikut
 ![36](https://user-images.githubusercontent.com/62319630/78800302-7e338a00-79e5-11ea-8cf7-e30d6d98cb30.PNG)
+Selanjutnya, memastikan perintah hapus pada tombol sudah dilengkapi dengan paramter id data.
 ![37](https://user-images.githubusercontent.com/62319630/78800304-7ecc2080-79e5-11ea-8dfa-f75c94b8c073.PNG)
+
+17. Mendistribusikan Aplikasi ke Website, Tahap terakhir adalah mendistribusikan aplikasi Angular agar dapat dijalankan pada browser. Jalankan perintah berikut ini:
 ![38](https://user-images.githubusercontent.com/62319630/78800312-8095e400-79e5-11ea-947e-39cf4530eb94.PNG)
+Perintah tersebut akan menciptakan folder dist pada proyek Angular.
 ![39](https://user-images.githubusercontent.com/62319630/78800315-812e7a80-79e5-11ea-8462-53ff6fdb9610.PNG)
+File-file di atas merupakan file hasil deployment Angular yang dapat dijalankan di berbagai lingkungan misalnya web, ekstensi Chrome, aplikasi desktop, maupun aplikasi mobile. Kemudian memindahkan isi folder tersebut pada folder htdocs pada Xampp. Pastikan nama folder pada htdocs adalah buku-alamat. 
 ![40](https://user-images.githubusercontent.com/62319630/78800317-81c71100-79e5-11ea-8903-19fe06ed5b20.PNG)
+ Terakhir, mengakses melalui browser dengan alamat localhost/buku-alamat. Danaplikasi Angular yangkita buat  berhasil didistribusikan dalam web seperti gambar dibawah ini
 ![41](https://user-images.githubusercontent.com/62319630/78800324-82f83e00-79e5-11ea-97cd-6bfc93b5a838.PNG)
