@@ -106,3 +106,5 @@ Keempat, menambahkan fungsi konfirmasi() pada dialog-konfirmasi/dialog-konfirmas
 ![45](https://user-images.githubusercontent.com/62319630/78651446-8bb81980-78ea-11ea-981a-95bebc69d874.PNG)
 ![46](https://user-images.githubusercontent.com/62319630/78651448-8ce94680-78ea-11ea-811d-33089e1aa525.PNG)
 Kondisional if(result == 'true') pada tahap 4 adalah untuk mengeksekusi jika pengguna menyetujui konfirmasi penghapusan. Jika variabel result bernilai true maka hal itu berarti pengguna menyetujui penghapusan data. Buka console (Ctrl+Shift+i) pada browser untuk memastikan bahwa semua berjalan benar. Jika terdapat output Menghapus data saat tombol YA, Hapus! maka semua benar-benar sudah benar.
+
+9. Membuat API menggunakan Codeneigniter,
