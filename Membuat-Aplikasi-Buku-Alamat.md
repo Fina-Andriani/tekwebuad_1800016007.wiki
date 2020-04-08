@@ -154,3 +154,15 @@ Ketiga, update file app.component.html sehingga seperti pada kode berikut:
 Kode *ngFor="let item of dataAlamat" yang ada pada tag list-item akan melakukan perulangan sepanjang data dataAlamat yang merupakan hasil dari pembacaan data pada server. Coba lakukan penambahan data pada server, maka secara otomatis data akan tampil pada list yang sudah dibuat.
 Gambar dibawah merupakan contoh tampilan data yang berhasil diambil dari server.
 ![19](https://user-images.githubusercontent.com/62319630/78743042-ba380200-7987-11ea-878e-17e637f9299a.PNG)
+
+![20](https://user-images.githubusercontent.com/62319630/78748497-61239a80-7996-11ea-9bf9-e6c9db5d1508.PNG)
+![21](https://user-images.githubusercontent.com/62319630/78748502-6385f480-7996-11ea-98b5-18a3199f17a7.PNG)
+![22](https://user-images.githubusercontent.com/62319630/78748506-64b72180-7996-11ea-8c63-3782ba148316.PNG)
+![23](https://user-images.githubusercontent.com/62319630/78748507-654fb800-7996-11ea-8d55-69417cf35d5c.PNG)
+![24](https://user-images.githubusercontent.com/62319630/78748509-6680e500-7996-11ea-90e8-216941293e20.PNG)
+![25](https://user-images.githubusercontent.com/62319630/78748511-67197b80-7996-11ea-9a19-60821ea8350c.PNG)
+![26](https://user-images.githubusercontent.com/62319630/78748516-68e33f00-7996-11ea-873d-c56ab158ac2f.PNG)
+![27](https://user-images.githubusercontent.com/62319630/78748518-6a146c00-7996-11ea-8711-2e13b94f9d92.PNG)
+![28](https://user-images.githubusercontent.com/62319630/78748524-6aad0280-7996-11ea-8164-c64fa4359b61.PNG)
+![29](https://user-images.githubusercontent.com/62319630/78748527-6b459900-7996-11ea-9fe9-f406709a96b1.PNG)
+![30](https://user-images.githubusercontent.com/62319630/78748529-6c76c600-7996-11ea-9454-7bf9269afd1a.PNG)
